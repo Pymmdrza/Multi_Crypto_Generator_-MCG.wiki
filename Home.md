@@ -2,6 +2,9 @@
 
 # Multi Crypto Generator [MCG]
 
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/yD-_kCeRYpI/0.jpg)](https://www.youtube.com/watch?v=yD-_kCeRYpI)
+
 Multi Crypto Generator (MCG) Version 1 . Free Download Now … For All
 
 Creating and creating private subscribers and wallets with a default number of 1000 per hour, optimized and suitable for Windows.
